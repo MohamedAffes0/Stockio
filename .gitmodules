@@ -1,0 +1,9 @@
+[submodule "Stockio-backend"]
+	path = Stockio-backend
+	url = https://github.com/MohamedAffes0/Stockio-backend.git
+[submodule "Stockio-frontend"]
+	path = Stockio-frontend
+	url = https://github.com/MohamedAffes0/Stockio-frontend.git
+[submodule "Stockio-ml"]
+	path = Stockio-ml
+	url = https://github.com/MohamedAffes0/Stockio-ml.git

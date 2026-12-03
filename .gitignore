@@ -1,0 +1,5 @@
+.env
+.github/modernize/
+.idea/
+.vscode/
+.claude/
